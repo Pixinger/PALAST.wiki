@@ -7,4 +7,4 @@ Geschrieben wurde das Programm in Microsoft VS2010 C# Express.
 
 Die aktuelle Version ist [YAAL v1.1](https://github.com/Pixinger/YetAnotherArmaLauncher/blob/master/_releases/YAAL_1_1.rar?raw=true).
 
-Die Lizenz ist die MIT Lizenz. Näheres erfahrt Ihr über den "Info" Button in der Software.
+Als Lizenz habe ich die MIT Lizenz gewählt. Näheres erfahrt Ihr über den "Info" Button in der Software.
