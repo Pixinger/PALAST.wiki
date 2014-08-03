@@ -5,7 +5,7 @@ Er ist nicht besser, er ist nicht schneller. Er ist meiner, und dazu noch OpenSo
 Wer also wissen möchte was das Programm so auf seinem Rechner anstellt, ist hier an der richtigen Adresse.
 Geschrieben wurde das Programm in Microsoft VS2010 C# Express.
 
-Die aktuelle Version ist [YAAL v1.3](https://github.com/Pixinger/YetAnotherArmaLauncher/blob/master/_releases/YAAL_1_3.rar?raw=true).
+Die aktuelle Version ist [YAAL v1.4](https://github.com/Pixinger/YetAnotherArmaLauncher/blob/master/_releases/YAAL_1_4.rar?raw=true).
 
 Bei einem Update könnt Ihr die alte "configuration.xml" in den neuen Ordner kopieren um Eure Daten zu übernehmen.
 
