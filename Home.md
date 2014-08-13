@@ -12,4 +12,4 @@ Bei einem Update könnt Ihr die alte "configuration.xml" in den neuen Ordner kop
 Als Lizenz habe ich die MIT Lizenz gewählt. Näheres erfahrt Ihr über den "Info" Button in der Software.
 
 Changelog:
-> sssss
+> bugfix: Direkte Verbindung auf den Server funktioniert nun.
