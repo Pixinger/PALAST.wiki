@@ -10,3 +10,6 @@ Die aktuelle Version ist [YAAL v1.6](https://github.com/Pixinger/YetAnotherArmaL
 Bei einem Update könnt Ihr die alte "configuration.xml" in den neuen Ordner kopieren um Eure Daten zu übernehmen.
 
 Als Lizenz habe ich die MIT Lizenz gewählt. Näheres erfahrt Ihr über den "Info" Button in der Software.
+
+Changelog:
+> sssss
