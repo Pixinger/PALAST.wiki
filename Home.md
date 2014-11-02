@@ -13,3 +13,6 @@ Als Lizenz habe ich die MIT Lizenz gewählt. Näheres erfahrt Ihr über den "Inf
 
 Changelog:
 > bugfix: Direkte Verbindung auf den Server funktioniert nun.
+
+Roadmap:
+Momentan wird an YAAL V2 gearbeitet. Mit dieser Version erhält dann ein kleines Sync-Tool Einzug in den Launcher. Mehr dazu, wenn die Version 2 fertig ist.
