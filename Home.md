@@ -7,7 +7,7 @@ Entstanden ist das Tool vor allem aus Neugierde gepaart mit einem Schuss Frustra
 Bei der Entscheidung um OpenSource geht es nicht darum das Programm kostenfrei anzubieten, sondern um die Möglichkeit jedem Einblick in die Quellen zu gewähren. So kann jeder Helfen das Programm sicher und stabil zu gestalten. Wer also wissen möchte was das Programm auf seinem Rechner anstellt, ist hier an der richtigen Adresse. 
 
 Aktuell befindet sich PALAST in der Betaphase.
-[PALAST v2.1](https://github.com/Pixinger/YetAnotherArmaLauncher/blob/master/_releases/setupPALAST_2_1.exe?raw=true).
+[PALAST v2.1](https://github.com/Pixinger/YetAnotherArmaLauncher/blob/master/_releases/setupPALAST_2_2.exe?raw=true).
 ***
 
 Die alte Version von YAAL findet Ihr hier:
