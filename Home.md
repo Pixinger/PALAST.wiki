@@ -8,6 +8,14 @@ Bei der Entscheidung um OpenSource geht es nicht darum das Programm kostenfrei a
 
 Aktuell befindet sich PALAST in der Betaphase.
 [PALAST v2.3](https://github.com/Pixinger/YetAnotherArmaLauncher/blob/master/_releases/setupPALAST.exe?raw=true).
+
+Changelog:
+09.11.2014
+Neu: Updatecheck kann im Einstellungsdialog deaktiviert werden.
+Neu: Armaverzeichnis wird strenger geprüft.
+Neu: Armaverzeichnis wird nach Möglichkeit aus der Registry gelesen.
+Änderung: GUI nach Idee von M@cGyver angepasst.
+
 ***
 
 Die alte Version von YAAL findet Ihr hier:
