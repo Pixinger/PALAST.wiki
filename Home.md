@@ -14,10 +14,10 @@ Changelog:
 ***
 09.11.2014
 
-Neu: Updatecheck kann im Einstellungsdialog deaktiviert werden.
-Neu: Armaverzeichnis wird strenger geprüft.
-Neu: Armaverzeichnis wird nach Möglichkeit aus der Registry gelesen.
-Änderung: GUI nach Idee von M@cGyver angepasst.
+* Neu: Updatecheck kann im Einstellungsdialog deaktiviert werden.
+* Neu: Armaverzeichnis wird strenger geprüft.
+* Neu: Armaverzeichnis wird nach Möglichkeit aus der Registry gelesen.
+* Änderung: GUI nach Idee von M@cGyver angepasst.
 
 ***
 
