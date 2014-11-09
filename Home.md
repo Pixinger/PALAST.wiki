@@ -12,7 +12,6 @@ Aktuell befindet sich PALAST in der Betaphase.
 
 Changelog:
 ***
-
 09.11.2014
 
 Neu: Updatecheck kann im Einstellungsdialog deaktiviert werden.
