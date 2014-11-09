@@ -9,8 +9,8 @@ Bei der Entscheidung um OpenSource geht es nicht darum das Programm kostenfrei a
 Aktuell befindet sich PALAST in der Betaphase.
 [PALAST v2.3](https://github.com/Pixinger/YetAnotherArmaLauncher/blob/master/_releases/setupPALAST.exe?raw=true).
 
-***
-Changelog:
+
+Changelog:***
 
 09.11.2014
 
