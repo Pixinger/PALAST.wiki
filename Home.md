@@ -13,9 +13,9 @@ Aktuell befindet sich PALAST in der Betaphase.
 Changelog:
 ***
 10.11.2014 (Version 2.4)
-* Neu: Updateerinnerung mit Link auf die Webseite.
-* Neu: Erweiterte Teamspeak 3 Erkennung für den TFAR Installer.
-* Fix: Logging System funktionierte nicht.
+* Neu: Updateerinnerung mit Link auf die Webseite (thx M@cGyver).
+* Neu: Erweiterte Teamspeak 3 Erkennung für den TFAR Installer (thx Wolf).
+* Fix: Logging System funktionierte nicht (thx Wolf).
 
 ***
 09.11.2014 (Version 2.3)
