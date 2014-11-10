@@ -12,7 +12,7 @@ Aktuell befindet sich PALAST in der Betaphase.
 
 Changelog:
 ***
-10.11.2014 (Version 2.4)
+10.11.2014 (Version 2.5)
 * Fix: Crash bei TS3 Erkennung *wurgs*
 
 ***
