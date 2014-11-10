@@ -7,10 +7,16 @@ Entstanden ist das Tool vor allem aus Neugierde gepaart mit einem Schuss Frustra
 Bei der Entscheidung um OpenSource geht es nicht darum das Programm kostenfrei anzubieten, sondern um die Möglichkeit jedem Einblick in die Quellen zu gewähren. So kann jeder Helfen das Programm sicher und stabil zu gestalten. Wer also wissen möchte was das Programm auf seinem Rechner anstellt, ist hier an der richtigen Adresse. 
 
 Aktuell befindet sich PALAST in der Betaphase.
-[PALAST v2.3](https://github.com/Pixinger/YetAnotherArmaLauncher/blob/master/_releases/setupPALAST.exe?raw=true).
+[PALAST v2.4](https://github.com/Pixinger/YetAnotherArmaLauncher/blob/master/_releases/setupPALAST.exe?raw=true).
 
 
 Changelog:
+***
+10.11.2014 (Version 2.4)
+* Neu: Updateerinnerung mit Link auf die Webseite.
+* Neu: Erweiterte Teamspeak 3 Erkennung für den TFAR Installer.
+* Fix: Logging System funktionierte nicht.
+
 ***
 09.11.2014 (Version 2.3)
 
