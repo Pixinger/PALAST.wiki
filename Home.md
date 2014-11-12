@@ -6,8 +6,7 @@ Es handelt sich um einen Arma-Launcher mit integrierter Addon-Sync Funktion. Von
 Entstanden ist das Tool vor allem aus Neugierde gepaart mit einem Schuss Frustration. So haben alle bisher getesteten Programme nicht wirklich den Kern meiner Anforderung getroffen. Zu aufwändig, zu einfach, zu dick, zu dünn. Vor allem auf der Serverseite habe ich mir eine Lösung gewünscht, die es dem Admin erlaubt die Addons direkt aus dem Arma-Verzeichnis heraus mit einem Klick auf dem Webserver bereit zustellen. 
 Bei der Entscheidung um OpenSource geht es nicht darum das Programm kostenfrei anzubieten, sondern um die Möglichkeit jedem Einblick in die Quellen zu gewähren. So kann jeder Helfen das Programm sicher und stabil zu gestalten. Wer also wissen möchte was das Programm auf seinem Rechner anstellt, ist hier an der richtigen Adresse. 
 
-Aktuell befindet sich PALAST in der Betaphase.
-[(Download PALAST)](https://github.com/Pixinger/YetAnotherArmaLauncher/blob/master/_releases/setupPALAST.exe?raw=true).
+Aktuell befindet sich PALAST in der Betaphase [(download PALAST)](https://github.com/Pixinger/YetAnotherArmaLauncher/blob/master/_releases/setupPALAST.exe?raw=true).
 
 
 Changelog:
