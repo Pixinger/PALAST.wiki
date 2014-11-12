@@ -7,10 +7,18 @@ Entstanden ist das Tool vor allem aus Neugierde gepaart mit einem Schuss Frustra
 Bei der Entscheidung um OpenSource geht es nicht darum das Programm kostenfrei anzubieten, sondern um die Möglichkeit jedem Einblick in die Quellen zu gewähren. So kann jeder Helfen das Programm sicher und stabil zu gestalten. Wer also wissen möchte was das Programm auf seinem Rechner anstellt, ist hier an der richtigen Adresse. 
 
 Aktuell befindet sich PALAST in der Betaphase.
-[PALAST v2.5](https://github.com/Pixinger/YetAnotherArmaLauncher/blob/master/_releases/setupPALAST.exe?raw=true).
+[PALAST v2.6](https://github.com/Pixinger/YetAnotherArmaLauncher/blob/master/_releases/setupPALAST.exe?raw=true).
 
 
 Changelog:
+***
+12.11.2014 (Version 2.6)
+* Fix: TS3 Erkennung
+* Änderung: Sicherheitsabfragen an bestimmten Stellen
+* Änderung: Log-Dateien werden nun im Local-App Verzeichnis des Benutzers abgelegt und nicht mehr direkt im Installationsverzeichnis.
+* Neu: Verbesserungen im Installer
+* Neu: Automatischer Download von neuen Updates möglich.
+
 ***
 10.11.2014 (Version 2.5)
 * Fix: Crash bei TS3 Erkennung *wurgs*
