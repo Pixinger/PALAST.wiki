@@ -1,5 +1,9 @@
 ###Download 
 Aktuell befindet sich PALAST in der Betaphase [(download PALAST)](https://github.com/Pixinger/YetAnotherArmaLauncher/blob/master/_releases/setupPALAST.exe?raw=true).
+###Anleitung
+* [Anleitung PALAST](https://github.com/Pixinger/PALAST/wiki/PALAST)
+* [Anleitung PALAST RepoManager](https://github.com/Pixinger/PALAST/wiki/PALAST---RepoManager) (nur für Admins interessant)
+* [Anleitung PALAST RSM Service](https://github.com/Pixinger/PALAST/wiki/PALAST---RSM-Service) (nur für Admins interessant)
 
 ###Was ist PALAST?
 
