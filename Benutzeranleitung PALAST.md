@@ -1,4 +1,4 @@
-#Benutzeranleitung PALAST
+#Benutzeranleitung
 Nachdem PALAST gestartet wurde, wirst Du aufgefordert die Angabe deines ARMA Verzeichnisses zu überprüfen. Gib in diesem Dialog an, an welchem Ort Deine arma3.exe liegt. PALAST wird dann in diesem Ordner nach Addons suchen und die angegebene arma3.exe zum Starten von ARMA verwenden. Es werden *ausschließlich* Addons gesucht, deren Name mit dem Zeichen "@" anfängt!
 
 In der Liste auf der linken Seite werden Deine erstellten Vorlagen angezeigt. Zu jeder Vorlage können verschiedene Addons aktiviert und gewünschte Kommandozeilen Parameter definiert werden. In der Regel definiert man für jeden Server eine eigene Vorlage.
