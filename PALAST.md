@@ -1,5 +1,5 @@
 #Benutzeranleitung PALAST
-Nachdem PALST gestartet wurde, wirst Du aufgefordert die Angabe deines ARMA Verzeichnisses zu überprüfen. Gib in diesem Dialog an, an welchem Ort Deine arma3.exe liegt. PALAST wird dann in diesem Ordner nach Addons suchen und die angegebene arma3.exe zum Starten von ARMA verwenden. Es werden *ausschließlich* Addons gesucht, deren Name mit dem Zeichen "@" anfängt!
+Nachdem PALAST gestartet wurde, wirst Du aufgefordert die Angabe deines ARMA Verzeichnisses zu überprüfen. Gib in diesem Dialog an, an welchem Ort Deine arma3.exe liegt. PALAST wird dann in diesem Ordner nach Addons suchen und die angegebene arma3.exe zum Starten von ARMA verwenden. Es werden *ausschließlich* Addons gesucht, deren Name mit dem Zeichen "@" anfängt!
 
 In der Liste auf der linken Seite werden Deine erstellten Vorlagen angezeigt. Zu jeder Vorlage können verschiedene Addons aktiviert und gewünschte Kommandozeilen Parameter definiert werden. In der Regel definiert man für jeden Server eine eigene Vorlage.
 
@@ -31,3 +31,18 @@ PALAST kann Dir ein wenig Arbeit beim Installieren der TFAR DLLs in Teamspeak ab
 Um den Installer zu starten, klicke auf das TFAR-Addon. Wenn dieses Addon Teamspeak-DLLs enthält, wird die TFAR Taste über der Addonliste automatisch aktiv. PALAST wird nun automatisch nach dem Teamspeak Plugin Ordner suchen und die Dateien kopieren. Teamspeak muss dazu kurz beendet werden.
 
 ![PALAST](https://raw.githubusercontent.com/Pixinger/PALAST/master/wiki/PALAST08.png)
+
+## Remote Server Manager (nur für Administratoren interessant)
+PALAST verfügt über einen *Remote Server Manager*, ein kleines Tool über das Du den Status Deines Gameserver abfragen und die arm3server.exe starten und stoppen kannst. Dazu muss auf dem Server *PALAST.RSM.Service* installiert und eingerichtet sein.
+
+Zum öffnen des RSM Dialoges klicke auf das Schild rechts neben den Tasten für Deine Vorlagen.
+
+![PALAST](https://raw.githubusercontent.com/Pixinger/PALAST/master/wiki/PALAST09.png)
+
+PALAST wird nun versuchen eine Verbindung zum RSM Service des Gameservers aufzubauen. 
+Danach kannst Du über den Dialog ganz einfach Addons auswählen und die arma3server.exe starten und stoppen.
+
+![PALAST](https://raw.githubusercontent.com/Pixinger/PALAST/master/wiki/PALAST10.png)
+
+## Was kann PALAST sonst noch?
+Nichts! Außer den Dingen die ich vergessen habe ;-)
