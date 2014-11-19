@@ -1,7 +1,7 @@
 ###Anleitung
-* [Anleitung PALAST](https://github.com/Pixinger/PALAST/wiki/PALAST)
-* [Anleitung PALAST RepoManager](https://github.com/Pixinger/PALAST/wiki/PALAST---RepoManager) (nur für Admins interessant)
-* [Anleitung PALAST RSM Service](https://github.com/Pixinger/PALAST/wiki/PALAST---RSM-Service) (nur für Admins interessant)
+* [Anleitung PALAST](https://github.com/Pixinger/PALAST/wiki/Doku-PALAST)
+* [Anleitung PALAST RepoManager](https://github.com/Pixinger/PALAST/wiki/Doku-RepoManager) (nur für Admins interessant)
+* [Anleitung PALAST RSM Service](https://github.com/Pixinger/PALAST/wiki/Doku-RSM-Service) (nur für Admins interessant)
 
 ###Was ist PALAST?
 
