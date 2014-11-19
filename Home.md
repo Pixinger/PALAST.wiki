@@ -1,3 +1,6 @@
+###Download
+Hier geht es zur [Download Seite](https://github.com/Pixinger/PALAST/wiki/Download).
+
 ###Anleitung
 * [Anleitung PALAST](https://github.com/Pixinger/PALAST/wiki/Doku-PALAST)
 * [Anleitung PALAST RepoManager](https://github.com/Pixinger/PALAST/wiki/Doku-RepoManager) (nur für Admins interessant)
