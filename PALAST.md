@@ -29,3 +29,5 @@ Wenn Du fertig bist und den Dialog beendest, können die Addons sofort verwendet
 ##Task Force Arrowhead Radio - Installer
 PALAST kann Dir ein wenig Arbeit beim Installieren der TFAR DLLs in Teamspeak abnehmen. Dazu muss PALAST in der Regel als Administrator gestartet werden, das es sonst keine Schreibrechte im Teamspeak Verzeichnis hat.
 Um den Installer zu starten, klicke auf das TFAR-Addon. Wenn dieses Addon Teamspeak-DLLs enthält, wird die TFAR Taste über der Addonliste automatisch aktiv. PALAST wird nun automatisch nach dem Teamspeak Plugin Ordner suchen und die Dateien kopieren. Teamspeak muss dazu kurz beendet werden.
+
+![PALAST](https://raw.githubusercontent.com/Pixinger/PALAST/master/wiki/PALAST08.png)
