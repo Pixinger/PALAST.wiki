@@ -1,6 +1,8 @@
 #Download
 Aktuell befindet sich PALAST in der Betaphase [(download PALAST)](https://github.com/Pixinger/YetAnotherArmaLauncher/blob/master/_releases/setupPALAST.exe?raw=true).
 
+Die alte Version von YAAL findet Ihr hier:
+[YAAL v1.6](https://github.com/Pixinger/YetAnotherArmaLauncher/blob/master/_releases/YAAL_1_6.rar?raw=true).
 
 ***
 ###Changelog:
@@ -37,8 +39,3 @@ Aktuell befindet sich PALAST in der Betaphase [(download PALAST)](https://github
 * Neu: Armaverzeichnis wird strenger geprüft.
 * Neu: Armaverzeichnis wird nach Möglichkeit aus der Registry gelesen.
 * Änderung: GUI nach Idee von M@cGyver angepasst.
-
-***
-
-Die alte Version von YAAL findet Ihr hier:
-[YAAL v1.6](https://github.com/Pixinger/YetAnotherArmaLauncher/blob/master/_releases/YAAL_1_6.rar?raw=true).
