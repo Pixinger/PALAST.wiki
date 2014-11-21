@@ -7,6 +7,11 @@ Die alte Version von YAAL findet Ihr hier:
 ***
 ###Changelog:
 
+21.11.2014 (Version 3.1)
+* Neu: Serverinfromationen können abgefragt werden (thx OneTwo).
+* Neu: Parameter können auf- und zugeklappt werden.
+
+***
 18.11.2014 (Version 3.0)
 * Neu: RSM Service
 * Neu: RepoManager
