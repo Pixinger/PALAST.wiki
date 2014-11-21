@@ -1,5 +1,5 @@
 ###Download
-Hier geht es zur [Download Seite](https://github.com/Pixinger/PALAST/wiki/Download).
+Hier geht es zur [Download/Changelog Seite](https://github.com/Pixinger/PALAST/wiki/Download).
 
 ###Anleitung
 * [Anleitung PALAST](https://github.com/Pixinger/PALAST/wiki/Doku-PALAST)
