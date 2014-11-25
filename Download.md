@@ -7,6 +7,18 @@ Die alte Version von YAAL findet Ihr hier:
 ***
 ###Changelog:
 
+25.11.2014 (Version 3.3)
+* Neu: Administratoren können über den RSM Missionen direkt hochladen (thx ACE5th).
+* Neu: RSM Rechtesystem (Start/Stop/Upload).
+* Änderung: RSM-Service bleibt online, während der Einstellungs-Dialog geöffnet ist. Das birgt zwar ein paar Gefahren, aber ich werde das im Auge behalten.
+* Änderung: RSM-Service XML hat eine Formatänderung erhalten :-( Dadurch werden alte Konfigurationen leider nicht mehr automatisch übernommen. Sorry dafür, aber es hat sich ein blöder Tippfehler eingeschlichen.
+* Änderung: Icon
+* Fix: Kleinigkeiten die eigentlich keinem auffallen sollten ;-).
+
+***
+develop only (Version 3.2)
+
+***
 21.11.2014 (Version 3.1)
 * Neu: Serverinfromationen können abgefragt werden (thx OneTwo).
 * Neu: Parameter können auf- und zugeklappt werden.
