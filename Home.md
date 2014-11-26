@@ -1,6 +1,26 @@
 ###Download
 Hier geht es zur [Download/Changelog Seite](https://github.com/Pixinger/PALAST/wiki/Download).
 
+###Features
+Für alle Spieler:
+* Übersichtlicher Arma-Launcher.
+* Schnelle Auswahl der benötigten Addons.
+* Unterstützt Arma3 Kommandozeilen Parameter.
+* Direkte Verbindung auf den Gameserver möglich.
+* Verwaltung von verschiedenen Servern und Konfigurationen.
+* Anzeige der Serverinformationen (inkl. aktuelle Spieler, Serverversion, etc.)
+* Addon Synchronisierung von PALAST-Repositories.
+* Einfacher TFAR Installer.
+* Automatische Installation von "userconfig"s nach einem Addon-Sync.
+* OpenSource
+
+Für Serveradmins:
+* Generierung der Addon-Repositories direkt aus dem Gameserver Verzeichnis.
+* Automatische Aktualisierung der Addon-Repositories vor dem Starten des Gameservers.
+* Starten und stoppen des Gameservers über PALAST (inkl. Benutzermanagement).
+* Anzeigen, aktivieren und deaktivieren der Addons des Gameservers über PALAST.
+* Hochladen von Missionen über PALAST (inkl. Benutzermanagement).
+
 ###Anleitung
 * [Anleitung PALAST](https://github.com/Pixinger/PALAST/wiki/Doku-PALAST)
 * [Anleitung PALAST RepoManager](https://github.com/Pixinger/PALAST/wiki/Doku-RepoManager) (nur für Admins interessant)
