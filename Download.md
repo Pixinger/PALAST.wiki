@@ -7,6 +7,12 @@ Die alte Version von YAAL findet Ihr hier:
 ***
 ###Changelog:
 
+03.12.2014 (Version 3.4)
+* Neu: Die Arma3.cfg kann über PALAST angepasst werden / aktuell nur "forceDisplayAdapterId" (thx M@cGyver).
+* Fix: RSM: Hochgeladene Missionen mit Sonderzeichen erhielten falsche Dateinamen.
+* Fix: RSM: Aktivierte Addons wurden nicht korrekt zurückgeliefert.
+
+***
 25.11.2014 (Version 3.3)
 * Neu: Administratoren können über den RSM Missionen direkt hochladen (thx ACE5th).
 * Neu: RSM Rechtesystem (Start/Stop/Upload).
