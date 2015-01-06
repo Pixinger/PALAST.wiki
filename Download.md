@@ -7,6 +7,10 @@ Die alte Version von YAAL findet Ihr hier:
 ***
 ###Changelog:
 
+06.01.20154 (Version 3.6)
+* Änderung: Startbutton blinkt.
+
+***
 06.01.20154 (Version 3.5)
 * Änderung: Oberfläche angepasst, da es immer wieder Leute gibt, welche die "Start" Taste nicht finden.
 * Änderung: RSM Fenster zeigt nun den Servernamen an um Verwechslungen auszuschliessen.
