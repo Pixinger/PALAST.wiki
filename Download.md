@@ -10,7 +10,7 @@ Die alte Version von YAAL findet Ihr hier:
 06.01.20154 (Version 3.5)
 * Änderung: Oberfläche angepasst, da es immer wieder Leute gibt, welche die "Start" Taste nicht finden.
 * Änderung: RSM Fenster zeigt nun den Servernamen an um Verwechslungen auszuschliessen.
-* Entfernt: Die Arma3.cfg kann über PALAST angepasst werden.
+* Entfernt: Die Arma3.cfg kann über PALAST angepasst werden. Wer eventuell geänderte Werte zurücksetzen will, kann die in der Datei "Bibiotheken\Dokumente\Arma 3\Arma3.cfg". Diese Datei einfach mit einem Editor öffnen (z.B. Notepad) und dann den Eintrag "forcedAdapterId" auf "forcedAdapterId=-1;" stellen.
 
 ***
 03.12.2014 (Version 3.4)
