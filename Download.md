@@ -7,6 +7,12 @@ Die alte Version von YAAL findet Ihr hier:
 ***
 ###Changelog:
 
+06.01.20154 (Version 3.5)
+* Änderung: Oberfläche angepasst, da es immer wieder Leute gibt, welche die "Start" Taste nicht finden.
+* Änderung: RSM Fenster zeigt nun den Servernamen an um Verwechslungen auszuschliessen.
+* Entfernt: Die Arma3.cfg kann über PALAST angepasst werden.
+
+***
 03.12.2014 (Version 3.4)
 * Neu: Die Arma3.cfg kann über PALAST angepasst werden / aktuell nur "forceDisplayAdapterId" (thx M@cGyver).
 * Fix: RSM: Hochgeladene Missionen mit Sonderzeichen erhielten falsche Dateinamen.
