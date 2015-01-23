@@ -7,7 +7,14 @@ Die alte Version von YAAL findet Ihr hier:
 ***
 ###Changelog:
 
-06.01.20154 (Version 3.6)
+23.01.2015 (Version 3.7)
+* Änderung: Startbutton blinkt anders.
+* Fix: Arma 3 Other Profiles Ordner ist anscheinend nicht auf allen Systemen vorhanden und hat dort einen Fehler verursacht.
+
+***
+###Changelog:
+
+06.01.2015 (Version 3.6)
 * Änderung: Startbutton blinkt.
 
 ***
