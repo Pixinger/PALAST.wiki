@@ -1,6 +1,9 @@
 ###Download
 Hier geht es zur [Download/Changelog Seite](https://github.com/Pixinger/PALAST/wiki/Download).
 
+###Videos
+Tutorial [für Spieler](https://www.youtube.com/watch?v=d40yOAvx_nk).
+
 ###Features
 Für alle Spieler:
 * Übersichtlicher Arma-Launcher.
