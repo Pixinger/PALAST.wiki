@@ -11,7 +11,7 @@ Die alte Version von YAAL findet Ihr hier:
 ###Changelog:
 
 31.01.2015 (Version 3.12)
-* Neu: BattlEye Autostart
+* Neu: BattlEye Autostart (-useBE)
 
 ***
 ###Changelog:
