@@ -10,6 +10,12 @@ Die alte Version von YAAL findet Ihr hier:
 ***
 ###Changelog:
 
+31.01.2015 (Version 3.12)
+* Neu: BattlEye autostart
+
+***
+###Changelog:
+
 31.01.2015 (Version 3.9)
 * Neu: Addon Verzeichnisse
 * Fix: Ungültige Repo Adresse nach anlegen eines neuen Servers.
