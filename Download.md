@@ -2,13 +2,13 @@
 Tutorials [für Spieler](https://www.youtube.com/watch?v=d40yOAvx_nk).
 
 #Download
-Aktuell befindet sich PALAST in der Betaphase [(download PALAST)](https://github.com/Pixinger/YetAnotherArmaLauncher/blob/master/_releases/setupPALAST.exe?raw=true).
-
-Die alte Version von YAAL findet Ihr hier:
-[YAAL v1.6](https://github.com/Pixinger/YetAnotherArmaLauncher/blob/master/_releases/YAAL_1_6.rar?raw=true).
+[Download PALAST](https://github.com/Pixinger/YetAnotherArmaLauncher/blob/master/_releases/setupPALAST.exe?raw=true).
 
 ***
 ###Changelog:
+
+25.08.2015 (Version 3.14)
+* keine Änderungen, der Download wurde wieder aktiviert. Die Dateien wurden über den Onlinescanner "virustotal.com" geprüft.
 
 01.06..2015 (Version 3.13)
 * Fix: Formularausrichtung auf dem Parameter Panel
