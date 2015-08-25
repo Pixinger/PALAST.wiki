@@ -1,9 +1,12 @@
 #Download
-[Download PALAST](https://github.com/Pixinger/YetAnotherArmaLauncher/blob/master/_releases/setupPALAST.exe?raw=true).
-
 Der Download wurde mit dem Onlinescanner [VirusTotal.com](virustotal.com) geprüft.
-Sollte es Probleme mit Virenscannern geben, bitte ich um eine Information, damit ich dem Problem nachgehen kann. Bitte beachtet, dass PALAST zwangsläufig andere Programme startet (Arma.exe, BattleyEye, ...) und Daten aus dem Internet herunterlädt (Addons). Einige Virenscanner finden dieses Verhalten verdächtig - aber was will man machen !? Dafür ist das Programm ja nun einmal da. 
+Sollte es Probleme mit Virenscannern geben, bitte ich um eine Information, damit ich dem Problem nachgehen kann. Bitte beachtet, dass PALAST zwangsläufig andere Programme startet (Arma.exe, BattleyEye, ...) und Daten aus dem Internet herunterlädt (Addons). 
+
+Einige Virenscanner finden dieses Verhalten verdächtig - aber was will man machen !? Dafür ist das Programm ja nun einmal da. Weitere Informationen findet Ihr unter [Probleme](https://github.com/Pixinger/PALAST/wiki/Probleme).
+
 Die Verwendung von PALAST geschieht auf eigene Gefahr!
+
+Download [PALAST](https://github.com/Pixinger/YetAnotherArmaLauncher/blob/master/_releases/setupPALAST.exe?raw=true).
 
 #Videos:
 Tutorials [für Spieler](https://www.youtube.com/watch?v=d40yOAvx_nk).
