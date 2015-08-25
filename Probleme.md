@@ -20,6 +20,8 @@ Sollte es Probleme mit Virenscannern geben, bitte ich um eine Information, damit
 
 Ich gehe bei den Meldungen von einer Falschmeldung aus. Meines Wissens kann es vorkommen, dass ein Virenscanner einen Virus fehlerhaft identifiziert. Ich selber habe leider nicht die Ressourcen und das Wissen diesen Verdacht genauer zu verfolgen. 
 
-Da mir mit dem Beschlagnahmen meines Rechners und damit (davon gehe ich indirekt aus) einer Anzeige gedroht wurde (in Form eines Hinweises), habe ich dann den Download von PALAST entfernt. Auf Wunsch der Leute die PALAST aktuell verwenden, wurde der Download dann aber doch wieder freigegeben. 
+Da mir mit dem Beschlagnahmen meines Rechners und damit (davon gehe ich indirekt aus) einer Anzeige gedroht wurde (in Form eines Hinweises), habe ich danach den Download von PALAST entfernt. Auf Wunsch der Leute die PALAST aktuell verwenden, wurde der Download dann aber nach einigen Wochen wieder freigegeben. 
 
-Das Verbreiten eines Virus ist nicht in meinem Interesse. Allerdings kann ich auch nicht zu 100% garantieren dass mein Rechner selbst nicht infiziert wurde (das kann wohl keiner) und ich damit den Virus ungewollt verteile. Rechtliche Streitereien kann ich mir bei einem privaten Projekt wie diesem aber nicht leisten. Wer also PALAST nutzen möchte, tut dieses auf eigene Gefahr. Ich hoffe das meine Position nachvollziehbar ist.
+Das Verbreiten eines Virus ist nicht in meinem Interesse. Allerdings kann ich auch nicht zu 100% garantieren dass mein Rechner selbst nicht infiziert wurde (das kann wohl keiner) und ich damit den Virus ungewollt verteile. Rechtliche Streitereien kann ich mir bei einem privaten Projekt wie diesem aber nicht leisten.
+
+Wer also PALAST nutzen möchte, tut dieses auf eigene Gefahr. Ich hoffe das meine Position nachvollziehbar ist.
