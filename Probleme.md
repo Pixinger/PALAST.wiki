@@ -1,14 +1,25 @@
-# Antivirus
-Wir haben fest gestellt, dass es ab und zu Probleme mit Antivirus Programmen gibt (festgestellt mit Kasperski).
-Beim Synchronisieren eines Addons, werden von einigen Programm fälschlicher Weise die *.bisign Dateien als Viren erkannt. Im Falle von Kasperski werden die Dateien dann (ohne jede Meldung) geblockt. PALAST meldet dann, dass der Vorgang mit Fehlern beendet wurde.
-
-Wir vermuten das der Virenscanner die *.bisign Dateien muniert, weil sie eine für den Scanner unbekannte Signatur beinhaltet und einen "verschlüsselten" Charakter haben. Das können wir nicht beeinflussen, denn das ist der Sinn der *bisign Dateien. Mit Hilfer dieser Dateien kann der Server feststellen ob die Addons korrekt sind, oder vom benutzer verändert wurde. Den Vorgang nennt Bohemia Interaktive "PBO-Dateien signieren". 
-
-Reproduzieren lässt sich das Problem, indem ihr das Addon mit deaktiviertem Virescanner herunter ladet. Danach löscht Ihr einfach die *.bisign-Dateien aus dem Addon Verzeichnis und synchronisiert das Addon erneut, mit aktiviertem Virenscanner. Der Virenscanner sollte nun wieder den Vorgang blockieren. Da ihr nur die *.bisign-Dateien heruntergeladen habt, muss es an den bisign-Dateien liegen.
-
-Sollte jemand eine Lösung, oder bessere Erklärung für das Problem haben - immer her damit.
-
 # Falsche .NET Version
-Auf manchen Rechnern scheint die falsche .NET Version installiert zu sein. Dadurch schlägt das Syncronisieren fehl. In der LOG Datei von PALAST wird auf eine fehlerhafte MAGIC-NUMBER hingewiesen. Um dieses Problem zu beheben, könnt Ihr die benötigte Version von microsoft herunterladen.
+Auf manchen Rechnern scheint die falsche .NET Version installiert zu sein. Dadurch schlägt das Syncronisieren fehl. In der LOG Datei von PALAST wird auf eine fehlerhafte MAGIC-NUMBER hingewiesen. Um dieses Problem zu beheben, könnt Ihr die benötigte Version direkt von Microsoft herunterladen.
 
 [https://www.microsoft.com/de-de/download/details.aspx?id=42643](https://www.microsoft.com/de-de/download/details.aspx?id=42643)
+
+# Antivirus
+Von vereinzelten Nutzern, habe ich Probleme mit Virenscannern gemeldet bekommen. Ich kann mir diese Meldungen nicht wirklich erklären, vermute aber folgendes:
+
+1. PALAST startet zwangsläufig andere Programme (Arma.exe, BattleyEye, ...) 
+
+1. PALAST lädt Daten aus dem Internet herunter (Addons).
+
+1. PALAST lädt mit den Addons "verschlüsselte" Daten herunter (*.bisign).
+
+1. PALAST wird nur von wenigen Nutzern verwendet.
+
+Einige Virenscanner finden dieses Verhalten verdächtig - aber was will man machen !? Dafür ist das Programm ja nun einmal da. 
+
+Sollte es Probleme mit Virenscannern geben, bitte ich um eine Information, damit ich dem Problem nachgehen kann. Vielleicht gibt es die Möglichkeit die Datei dann direkt beim Scannerentwickler prüfen zu lassen.
+
+Ich gehe bei den Meldungen von einer Falschmeldung aus. Meines Wissens kann es vorkommen, dass ein Virenscanner einen Virus fehlerhaft identifiziert. Ich selber habe leider nicht die Ressourcen und das Wissen diesen Verdacht genauer zu verfolgen. 
+
+Da mir mit dem Beschlagnahmen meines Rechners und damit (davon gehe ich indirekt aus) einer Anzeige gedroht wurde (in Form eines Hinweises), habe ich dann den Download von PALAST entfernt. Auf Wunsch der Leute die PALAST aktuell verwenden, wurde der Download dann aber doch wieder freigegeben. 
+
+Das Verbreiten eines Virus ist nicht in meinem Interesse. Allerdings kann ich auch nicht zu 100% garantieren dass mein Rechner selbst nicht infiziert wurde (das kann wohl keiner) und ich damit den Virus ungewollt verteile. Rechtliche Streitereien kann ich mir bei einem privaten Projekt wie diesem aber nicht leisten. Wer also PALAST nutzen möchte, tut dieses auf eigene Gefahr. Ich hoffe das meine Position nachvollziehbar ist.
