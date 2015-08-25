@@ -1,41 +1,38 @@
-#Videos:
-Tutorials [für Spieler](https://www.youtube.com/watch?v=d40yOAvx_nk).
-
 #Download
 [Download PALAST](https://github.com/Pixinger/YetAnotherArmaLauncher/blob/master/_releases/setupPALAST.exe?raw=true).
 
+#Videos:
+Tutorials [für Spieler](https://www.youtube.com/watch?v=d40yOAvx_nk).
+
 ***
+
 ###Changelog:
 
+***
 25.08.2015 (Version 3.14)
 * keine Änderungen, der Download wurde wieder aktiviert. Die Dateien wurden über den Onlinescanner "virustotal.com" geprüft.
+
+***
 
 01.06..2015 (Version 3.13)
 * Fix: Formularausrichtung auf dem Parameter Panel
 
-###Changelog:
-
+***
 31.01.2015 (Version 3.12)
 * Neu: BattlEye Autostart (-useBE)
 
 ***
-###Changelog:
-
 31.01.2015 (Version 3.9)
 * Neu: Addon Verzeichnisse
 * Fix: Ungültige Repo Adresse nach anlegen eines neuen Servers.
 * Änderung: Automatische Prüfung des Repositories nach Öffnen des Sync-Dialoges.
 
 ***
-###Changelog:
-
 23.01.2015 (Version 3.7)
 * Änderung: Startbutton blinkt anders.
 * Fix: Arma 3 Other Profiles Ordner ist anscheinend nicht auf allen Systemen vorhanden und hat dort einen Fehler verursacht.
 
 ***
-###Changelog:
-
 06.01.2015 (Version 3.6)
 * Änderung: Startbutton blinkt.
 
