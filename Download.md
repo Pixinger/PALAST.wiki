@@ -16,6 +16,11 @@ Tutorials [für Spieler](https://www.youtube.com/watch?v=d40yOAvx_nk).
 ###Changelog:
 
 ***
+12.11.2015 (Version 3.15)
+* Fix: Der Dialog wurde etwas vergrößert. Bei einigen Leuten mit geänderten Schriften im Windows, hatten die Tasten keinen Platz mehr und wurden deshalb ausgeblendet (z.B. der Sync-Knopf).
+* Fix: Verschiedene Kleinigkeiten die im Laufe der Zeit aufgefallen sind.
+
+***
 25.08.2015 (Version 3.14)
 * keine Änderungen, der Download wurde wieder aktiviert. Die Dateien wurden über den Onlinescanner "virustotal.com" geprüft.
 
