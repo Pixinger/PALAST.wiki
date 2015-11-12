@@ -26,7 +26,7 @@ Tutorials [für Spieler](https://www.youtube.com/watch?v=d40yOAvx_nk).
 
 ***
 
-01.06..2015 (Version 3.13)
+01.06.2015 (Version 3.13)
 * Fix: Formularausrichtung auf dem Parameter Panel
 
 ***
